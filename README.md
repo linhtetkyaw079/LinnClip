@@ -24,6 +24,8 @@ UI is single-language: Myanmar selected shows Myanmar only, English shows Englis
 
 Login is handled by the Telegram bot **[@Linncliploginbot](https://t.me/Linncliploginbot)** — the app is the product, the bot is login + admin only. Processing runs on the LinnClip server; no API keys are stored in the app.
 
+📢 Telegram Channel: [https://t.me/linnclip](https://t.me/linnclip)
+
 ## Build / တည်ဆောက်နည်း
 
 - Android Studio, or Code Assist on a phone
