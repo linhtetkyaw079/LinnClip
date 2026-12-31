@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="recap_videos" path="recap_videos/" />
+    <files-path name="subtitles" path="subtitles/" />
+    <files-path name="voiceover" path="voiceover/" />
+    <files-path name="translate" path="translate/" />
+    <files-path name="splitter" path="splitter/" />
+    <files-path name="longtoshort" path="longtoshort/" />
+    <files-path name="dhamma" path="dhamma/" />
+</paths>

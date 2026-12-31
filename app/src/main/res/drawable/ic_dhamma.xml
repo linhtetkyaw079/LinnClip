@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960"
+    android:tint="#FFFFFF">
+  <!-- Pagoda silhouette (tiered roofs + spire), drawn for Dhamma Studio. -->
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M466,60 L494,60 L494,150 L466,150 Z"/>
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M400,190 L560,190 L520,140 L440,140 Z"/>
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M330,300 L630,300 L570,220 L390,220 Z"/>
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M260,430 L700,430 L630,330 L330,330 Z"/>
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M190,570 L770,570 L690,460 L270,460 Z"/>
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M300,600 L660,600 L660,760 L300,760 Z"/>
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M220,790 L740,790 L740,860 L220,860 Z"/>
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M150,880 L810,880 L810,920 L150,920 Z"/>
+</vector>
