@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.gif" alt="LinnClip" width="800"/></p>
+
 # LinnClip 🎬
 
 **Myanmar/English AI video recap, subtitles, voiceover and editor app** — Android, Kotlin + Jetpack Compose.
